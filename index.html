@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>Form</title>
+    <!-- MDB icon -->
+    <link rel="icon" href="img/mdb-favicon.ico" type="image/x-icon" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <!-- Google Fonts Roboto -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap"
+    />
+    <!-- MDB -->
+    <link rel="stylesheet" href="css/mdb.min.css" />
+  </head>
+  <body>
+
+    <div class="container d-flex justify-content-center align-items-center mt-5 g-3">
+      <div class="card p-4">
+        <h1 class="text-center mb-4">Create an Account</h1>
+        <form onsubmit="return form()" novalidate>
+          <div class="form-outline" data-mdb-input-init>
+            <input type="text" id="name" class="form-control" />
+            <label class="form-label" for="name">Name</label>
+          </div>
+          <div class="form-outline" data-mdb-input-init>
+            <input type="email" id="email" class="form-control" />
+            <label class="form-label" for="email">Email</label>
+          </div>
+          <div class="form-outline" data-mdb-input-init>
+            <input type="tel" id="phone" class="form-control" />
+            <label class="form-label" for="Phone">Phone</label>
+          </div>
+          <select name="" id="years"></select>
+          <select name="" id="months"></select>
+          <select name="" id="days"></select>
+          <div class="row g-3 align-items-center">
+            <div class="form-outline col-auto" data-mdb-input-init>
+              <input type="password" id="password" class="form-control" aria-describedby="textExample2" />
+              <label class="form-label" for="password">Password</label>
+            </div>
+          </div>
+          <div class="row g-3 align-items-center">
+            <div class="form-outline col-auto" data-mdb-input-init>
+              <input type="password" id="confirm-password" class="form-control" aria-describedby="textExample2" />
+              <label class="form-label" for="confirm-password">confirm password</label>
+            </div>
+          </div>
+          <input type="submit" class="btn btn-primary w-100" data-mdb-ripple-init value="Create"></input>
+        </form>
+      
+      </div>
+    
+    </div>
+
+
+
+
+
+
+
+    <script src="js/mine.js"></script>
+  </body>
+</html>
